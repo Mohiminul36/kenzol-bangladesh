@@ -42,15 +42,21 @@ The project focuses on brand identity, modern visual design, intuitive navigatio
 
 ## Project Screenshots
 
-Website screenshots will be added here.
+### Homepage
+![Homepage](homepage.png)
 
-## Project Information
+### About Us
+![About Us](about-us.png)
 
-- Industry: Automotive & Lubricants
-- Project Type: E-commerce Website
-- Platform: WordPress
-- Target Market: Bangladesh
-- Year: 2026
+### Shop Page
+![Shop](shop.png)
+
+### Product Details
+![Product Page](product-page.png)
+
+### Mobile Responsive Design
+![Mobile View](mobile-view.png)
+
 
 ---
 
