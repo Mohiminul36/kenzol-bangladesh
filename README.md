@@ -43,19 +43,13 @@ The project focuses on brand identity, modern visual design, intuitive navigatio
 ## Project Screenshots
 
 ### Homepage
-![Homepage](screencapture-kenzolbd-2026-12-01-12_19_20)
+![Homepage](homepage.png)
 
 ### About Us
 ![About Us](about-us.png)
 
-### Shop Page
-![Shop](shop.png)
-
 ### Product Details
 ![Product Page](product-page.png)
-
-### Mobile Responsive Design
-![Mobile View](mobile-view.png)
 
 
 ---
