@@ -43,7 +43,7 @@ The project focuses on brand identity, modern visual design, intuitive navigatio
 ## Project Screenshots
 
 ### Homepage
-![Homepage](homepage.png)
+![Homepage](screencapture-kenzolbd-2026-12-01-12_19_20)
 
 ### About Us
 ![About Us](about-us.png)
